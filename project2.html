@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Piano en c++ con SDL2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Descripcion del Piano con SDL2</h1>
+  </header>
+
+  <main style="padding: 2rem;">
+    <h2>Descripción</h2>
+    <p>
+        Piano digital de 42 teclas desarrollado en c/c++ utilizando la libreria SDL2 para el dibujo de la interfaz, manejo de entradas de teclado y mouse, reproduccion de sonidos de piano.
+        El programa recibe entradas de teclado y de mouse los cuales al coincidir con una tecla de piano reproduce una nota musical, de un set de notas musicales para piano. Ademas muestra una animacion sencilla de cambio de color
+        al momento de presionar o coincidir con una tecla.
+    </p>
+    <p>
+        Codigo modular para hacer mas sencillo el escalamiento de notas musicales, mas instrumentos o funciones adicionales. Ademas esta configurado con CMake lo que facilita su compilacion en diferentes entornos.
+    </p>
+
+    <h2>Video</h2>
+
+    <style>
+    .center {
+        text-align: center;
+    }
+    </style>
+
+    <div class="center">
+    <video controls width="55%">
+      <source src="assets/Piano/pianodem.mp4" type="video/mp4">
+      Tu navegador no soporta video.
+    </video>
+    </div>
+
+    <h2>Tecnologías utilizadas</h2>
+    <ul>
+      <li><strong id="textN1">Lenguaje:</strong> C++</li>
+      <li><strong id="textN2">Librerias/Frameoworks:</strong> SDL2(Graficos y Audio), SDL_mixer, SDL_ttf</li>
+      <li><strong id="textN3">Herramienta de compilacion cruzada:</strong> CMake</li>
+      <li><strong id="textN4">Entorno de desarrollo:</strong>Visual Studio Code/MSYS2(ucrt64)</li>
+      <li><strong id="textN5">Control de versiones:</strong> Git/Github</li>
+    </ul>
+
+    <h3>Caracteristicas del codigo</h3>
+    <ul>
+      <li>Manejo de clases y metodos de forma modular</li>
+      <li>Manejo de estados (Menu, Play y Pause)</li>
+      <li>Manejo y administracion de renderizado y updates para la interfaz</li>
+    </ul>
+
+    <h3>Alcances y Limitaciones</h3>
+    <ul>
+      <li>De acuerdo a los estandares de piano, 42 teclas es el maximo estable para el nuemro de teclas del Piano digital, debido a que incrmentar mas teclas supone añadir teclas poco practicas como entrada, por ejemplo: F1, F2, ESC, etc.</li>
+      <li>Tocar varia teclas al mismo tiempo es posible mientras no se supere el maximo de canales disponibles, generalmente 10, con el flag -1 como canal SDL_mixer busca un canal de audio libre y reproduce el sonido, sin embargo dependiendo de la frecuencia del uso de las teclas es posible que ya no exista un canal libre y el sonido de la ultima tecla presionada no se emite. Para esto en escalabilidad se encuentra la solucion propuesta.</li>
+    </ul>
+
+    <h3>Escalabilidad</h3>
+    <ul>
+      <li>Para evitar sobrecarga en los canales, utilizando una estructura FIFO para liberar el canal de audio de la primera tecla que se presiono, asi dar paso a la ultima tecla que se presiono.</li>
+      <li>Añadido de mas Instrumentos.</li>
+      <li>Grabacion de musica.</li>
+      <li>Base de datos con tonalidades conocidas para que el usuario aprenda viendo y repitiendo en el piano.</li>
+    </ul>
+
+
+
+
+    <button onclick="location.href='index.html'">⬅ Volver al portafolio</button>
+  </main>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pagina web ICMP Windows</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Descripcion de la Pagina web Windows</h1>
+  </header>
+
+  <main style="padding: 2rem;">
+    <h2>Descripción</h2>
+    <p>
+        El programa realiza para un control de dispositivos en linea mediante el protocolo ICMP en Windows, es decir realiza una consulta ping, enviando 3 paquetes y espera recibir la misma cantidad de paquetes, si haylatencia
+        se pierden paquetes o vuelven en mayor tiempo en ms, cuando el dispositivo al que se le hace ping esta desconectado ningun paquete vuelve con el protocolo ICMP (ping).
+    </p>
+    <p>
+        Se trabajo creando archivos .bat en windows, que realicen ping y el tiempo de demora en ms se guarda en una base de datos en mysql.
+        Estos archivos .bat se ejecutan cada 5 minutos utilizando el programador de tareas de Windows.
+    </p>
+
+    <p>
+        Con el programador de tareas de windows se ejecutan dos archivos .bat en linux cada minuto, el primer archivo .bat realiza ping a 10 servidores y los guarda en una base de datos en Mysql, el segundo archivo .bat extrae los resultados de los ping y los guarda en un archivo plano, para que la pagina web muestre una grafica, hecha con JavaScript mostrando los tiempos que se demora en vlver los paquetes del ping.
+        De esta forma valores altos en la grafica representan alta latencia y valores pequeños en la grafica representan menor latencia.
+    </p>
+
+    <style>
+    .center {
+        text-align: center;
+    }
+    </style>
+
+    <h2>Uso del programador de tareas en windows.</h2>
+
+    <img src="assets/ICMP/protaswin.png" alt="Proyecto 2" class="project-img">
+
+    Descomentando las lineas se pueden ejecutar los dos archivos shell.
+
+    <h2>Video</h2>
+
+    <div class="center">
+    <video controls width="65%">
+      <source src="assets/ICMP/ICMP.mp4" type="video/mp4">
+      Tu navegador no soporta video.
+    </video>
+    </div>
+
+    <h2>Tecnologías utilizadas</h2>
+    <ul>
+      <li><strong id="textN1">Lenguajes:</strong> PHP, JavaScript, HTML, CSS, archivos por lotes (.bat scripts)</li>
+      <li><strong id="textN1">Base de Datos:</strong> MySQL</li>
+      <li><strong id="textN2">Automatizacion:</strong> Programador de tareas en windows (task sheduler)</li>
+    </ul>
+
+    <h3>Caracteristicas</h3>
+    <ul>
+        <li>Monitoreo de 10 dispositvos definidos en el php.</li>
+        <li>Realizacion de ping en tiempo real ejecutando un archivo por lotes .bat con php.</li>
+        <li>Grafica de los datos extraidos de la base de datos usando JavaScript.</li>
+        <li>Automatizacion con el task sheduler ejecutando dos scripts cada 5 minutos para llenar la base de datos y extraer de la base de datos.</li> 
+    </ul>
+
+    <h3>Alcances y Limitaciones</h3>
+    <ul>
+      <li>El programa aun no utiliza docker o contenedores para ejecutarlo en diversos dispositivos.</li>
+      <li>Aun no esta subido en hosting, debido a que implica un costo el beneficio de ejecutar archivos en hostings externos.</li>
+    </ul>
+
+    <h3>Escalabilidad</h3>
+    <ul>
+      <li>Es posible añadir el control para mas dispositivos mas dispositvios</li>
+    </ul>
+
+    <button onclick="location.href='index.html'">⬅ Volver al portafolio</button>
+  </main>
+</body>
+</html>

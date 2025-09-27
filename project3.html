@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quizz en c++ con SDL2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Descripcion del quizz con SDL2</h1>
+  </header>
+
+  <main style="padding: 2rem;">
+    <h2>Descripción</h2>
+    <p>
+        Quizz hecho en c/c++ usando la libreria SDL2 para dibujo interfaz, SQLitte como base de datos embebida, utilizando el codigo fuente opensource de SQLite para que las consultas sean mas rapidas.
+        El programa comienza en una interfaz de inicio el cual se comienza a jugar cuando presionas el boton INICIAR, el cual redirige a una pantalla con todos los temas que contiene la base de datos, para que el usuario seleccione el tema
+        el cual quiere jugar, entonces el programa pasa al esta PlayState donde gestiona validacion de respuesta correcta, transicion de preguntas, contador de preguntas y puntaje. Al finalizar las preguntas voluntaria u obligada por el usuario, se pasa al estado de Puntaje, el cual muestra los resultados obtenidos.
+    </p>
+    <p>
+        La Base de datos es de tres tablas: Respuestas, Preguntas y Temas. Codigo modular para hacer mas sencillo el escalamiento, añadido de preguntas en la Base de datos, temas, y respuestas. Para la seleccion de preguntas dela base de datos y mostrar en la interfaz se utiliza numeros aleatorios para que la ruta de preguntas no sea repetida ni conocida en diferentes intentos.
+    </p>
+    <h2>Video</h2>
+
+    <style>
+    .center {
+        text-align: center;
+    }
+    </style>
+
+    <div class="center">
+    <video controls width="55%">
+      <source src="assets/Quizz/VideoQuizz.mp4" type="video/mp4">
+      Tu navegador no soporta video.
+    </video>
+    </div>
+
+    <h2>Tecnologías utilizadas</h2>
+    <ul>
+      <li><strong id="textN1">Lenguaje:</strong> C++</li>
+      <li><strong id="textN2">Librerias/Frameoworks:</strong> SDL2(Graficos y Audio), SQLite, SDL_ttf</li>
+      <li><strong id="textN3">Herramienta de compilacion cruzada:</strong> CMake</li>
+      <li><strong id="textN4">Entorno de desarrollo:</strong>Visual Studio Code/MSYS2(ucrt64)</li>
+      <li><strong id="textN5">Control de versiones:</strong> Git/Github</li>
+    </ul>
+
+    <h3>Caracteristicas del codigo</h3>
+    <ul>
+      <li>Manejo de clases y metodos de forma modular</li>
+      <li>Manejo de estados (Menu, Seleccion, Play y Pause, Score)</li>
+      <li>Manejo y administracion de renderizado y updates para la interfaz</li>
+    </ul>
+
+    <h3>Alcances y Limitaciones</h3>
+    <ul>
+      <li>Se puede añadir mas preguntas, temas y respuestas a la base de datos, segun la capacidad del dispositivo.</li>
+      <li>Cada pregunta es puro texto, pero queda pendiente el añadido de imagenes.</li>
+      <li>No cuenta con algoritmo de aprendizaje adaptativo, pero se esta trabajando en ello.</li>
+      <li>Sin sonido actualmente pero se le puede añadir para generar un mejor ambiente de juego.</li>
+    </ul>
+
+    <h3>Escalabilidad</h3>
+    <ul>
+        <li>Esta diseño para que se le pueda agregar un algoritmo de seleccion de pregunta para aprendizaje adaptativo.
+        <li>La estructura permite añadir mas preguntas.</li>
+        <li>Se esta trabajando enuna estructura de plantillas para que las preuguntas puedan incluir imagenes referentes, otros tipos de preguntas(preguntas de respuesta abierta), sonidos y video para utilizarlo como medio de aprendizaje. </li>
+    </ul>
+
+    <button onclick="location.href='index.html'">⬅ Volver al portafolio</button>
+  </main>
+</body>
+</html>

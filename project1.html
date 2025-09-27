@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dino Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Descripcion del Dino Game</h1>
+  </header>
+
+  <main style="padding: 2rem;">
+    <h2>Descripción</h2>
+    <p>El juego de Google Chrome replicado en python con Programacion Orientada a Objetos para escalabilidad, que funciona con las flechas up, down del teclado.</p>
+    <p>Añadido de animaciones, poderes como el escudo y martillo, que el dinosaurio tiene que tomarlos, mostrando en pantalla la un temporizador para mostrar la duracion del poder.</p>
+
+    <h2>Video</h2>
+
+    <style>
+    .center {
+        text-align: center;
+    }
+    </style>
+
+    <div class="center">
+    <video controls width="55%">
+      <source src="assets/dinogame/dinorunnerdemo.mp4" type="video/mp4">
+      Tu navegador no soporta video.
+    </video>
+    </div>
+
+    <h2>Tecnologías utilizadas</h2>
+    <ul>
+      <li>Python</li>
+    </ul>
+
+    <h3>Librerias utilizadas</h3>
+    <ul>
+      <li>pygame</li>
+      <li>os</li>
+    </ul>
+
+    <h3>Entorno de desarrollo</h3>
+    <p>VS Code</p>
+
+    <h3>Caracteristicas extra</h3>
+    <p>Añadido de poderes buenos y malos, cuando el dinosaurio toma el escudo se hace invencible y es inmune a los obstaculos pero si no esquiva el martillo entonces su score se reinicia a cero. Para todos los poderes incluye una animacion del dinosaurio.</p>
+
+    <h3>Escalabilidad</h3>
+    <p>El uso de herencia permite añadir mas obstaculos en el suelo y en el aire, mediante un vector que decide aleatoriamente que obstaculo sera el siguiente en mostrarse en pantalla. La clase padre para añadir poderes, permite añadir otros poderes, ademas que se cuenta con un set de animaciones para esos poderes.</p>
+
+
+
+
+    <button onclick="location.href='index.html'">⬅ Volver al portafolio</button>
+  </main>
+</body>
+</html>

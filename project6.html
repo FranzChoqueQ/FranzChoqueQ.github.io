@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visualizacion de planetas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Descripcion del visualizador de planetas</h1>
+  </header>
+
+  <main style="padding: 2rem;">
+    <h2>Descripción</h2>
+    <p>
+        El programa esta hecho con python, cuyo unico proposito es mostrar un sistema solar, y desplazamientos de planetas en 2D. Manejo de tamaños y desplazamiento flexible.
+    </p>
+    <p>
+        El proposito de este programa es escalarlo para visualizacion de un sistema solar, casi para que parezca 3D, esto se realizaria con orbitas keplerianas y un escalamiento de los planetas para tener una simulacion lo mas parecida posible al sistema solar verdadero.
+    </p>
+    <h2>Video</h2>
+
+    <style>
+    .center {
+        text-align: center;
+    }
+    </style>
+
+    <div class="center">
+    <video controls width="55%">
+      <source src="assets/Plane/explora.mp4" type="video/mp4">
+      Tu navegador no soporta video.
+    </video>
+    </div>
+
+    <h2>Tecnologías utilizadas</h2>
+    <ul>
+      <li><strong id="textN1">Lenguaje:</strong> Python</li>
+      <li><strong id="textN2">Librerias/Frameoworks:</strong> Pygame</li>
+    </ul>
+
+    <h3>Caracteristicas del codigo</h3>
+    <ul>
+      <li>Manejo de clases y metodos de forma modular.</li>
+      <li>Bucle de programa principal con los metodos HandleEvents(), Update(), y Render()</li>
+    </ul>
+
+
+    <h3>Escalabilidad</h3>
+    <ul>
+        <li>Diseñado para simulacion del sistema solar utilizando orbitas keplerianas para calcular la posicion de los planetas.</li>
+        <li>Algoritmo para que mediante el ajuste de tamaños de los planetas de la impresion de profundidad para el sistema solar.</li>
+    </ul>
+
+    <button onclick="location.href='index.html'">⬅ Volver al portafolio</button>
+  </main>
+</body>
+</html>
